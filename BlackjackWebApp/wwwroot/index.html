@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blackjack</title>
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Blackjack</h1>
+
+    <!-- Betting Controls -->
+    <section class="betting">
+      <div class="chips">
+        <!-- Quick bet chip buttons -->
+        <button class="chip" data-amount="10">$10</button>
+        <button class="chip" data-amount="25">$25</button>
+        <button class="chip" data-amount="50">$50</button>
+      </div>
+      <!-- Custom bet input -->
+      <input type="number" id="betAmount" placeholder="Custom bet" min="1">
+      <button id="betBtn">Place Bet</button>
+      <div id="balance">Balance: $500</div>
+    </section>
+
+    <!-- Game Board -->
+    <section class="board">
+      <div class="hand">
+        <h2>Dealer</h2>
+        <div id="dealer-cards" class="cards"></div>
+        <div id="dealer-total" class="total"></div>
+      </div>
+      <div class="hand">
+        <h2>Player</h2>
+        <div id="player-cards" class="cards"></div>
+        <div id="player-total" class="total"></div>
+      </div>
+    </section>
+
+    <!-- Game Controls -->
+    <section class="controls">
+      <button id="startBtn">Start Game</button>
+      <button id="hitBtn" disabled>Hit</button>
+      <button id="standBtn" disabled>Stand</button>
+      <button id="resetBtn">Restart Game</button>
+    </section>
+
+    <!-- Game Status Message -->
+    <section id="status" class="status">Place a bet to start.</section>
+  </main>
+
+  <!-- Game logic -->
+  <script src="js/game.js"></script>
+</body>
+</html>
